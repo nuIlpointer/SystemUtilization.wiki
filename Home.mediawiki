@@ -1,4 +1,5 @@
 Welcome to the SystemUtilization wiki!<br>
+1.0.0は起動しない問題を抱えています。使用しないようお願い申し上げます。<br>
 このプラグインは元々小規模のサーバー専用に開発されたプラグインを公開しているものです。<br>
 バグ報告などはtwitter.com/nuilpointerへお願いします。<br>
 ダウンロードは[[こちら|https://github.com/nuIlpointer/SystemUtilization/releases/download/1.0.0/SystemUtilization_1.0.0.jar]]
