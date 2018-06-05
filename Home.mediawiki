@@ -1,7 +1,7 @@
 Welcome to the SystemUtilization wiki!<br>
 このプラグインは元々小規模のサーバー専用に開発されたプラグインを公開しているものです。<br>
 バグ報告などはtwitter.com/nuilpointerへお願いします。<br>
-
+ダウンロードは[こちら>https://github.com/nuIlpointer/SystemUtilization/releases/download/1.0.0/SystemUtilization_1.0.0.jar]
 ==プラグインについて==
 このプラグインは、Minecraft サーバー及びそれが動作しているマシンの状態を表示します。
 次の情報を表示します:
